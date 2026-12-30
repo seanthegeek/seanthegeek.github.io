@@ -109,7 +109,7 @@ specially formatted `TXT` record in the DNS zone containing a list of
 authorized servers.
 
 Details about the exact record format [can be found
-here](https://www.openspf.org/SPF_Record_Syntax).
+here](https://intodns.ai/learn/spf-record-syntax).
 
 When a receiver mail server receives an email, it checks to see if the domain
 in the `MAIL FROM` part of the SMTP envelope has published a SPF record. If a
